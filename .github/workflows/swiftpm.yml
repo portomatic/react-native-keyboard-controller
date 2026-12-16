@@ -22,7 +22,7 @@ concurrency:
 
 jobs:
   generated-header:
-    runs-on: macos-26
+    runs-on: macos-26-w14
     name: 📄 Generated Swift header
     steps:
       - uses: actions/checkout@v4
@@ -38,7 +38,7 @@ jobs:
         run: git diff --exit-code HEAD -- ios/KeyboardControllerSwift.h
   build:
     name: 🏗️ Build example
-    runs-on: macos-26
+    runs-on: macos-26-w14
     timeout-minutes: 60
     env:
       YARN_IGNORE_PATH: "1"
